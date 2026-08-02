@@ -1,97 +1,44 @@
-# 📊 Omkar Yallurkar – Data Analyst / Power BI Fresher
+<h1>Hello, I'm Omkar! 👋</h1>
 
-Welcome to my GitHub profile!  
-I am a **BCA graduate** and an aspiring **Data Analyst / Power BI Developer** with hands-on experience in data analysis, visualization, and reporting.
+<hr>
 
----
+### 👤 About Me
+- 🎯 I'm working towards becoming a **Data Analyst**
+- 📊 Currently deep into **Hypothesis Testing, Statistics & SQL**
+- 🧠 Learning to turn raw data into business insights using Python & Power BI
+- 🤝 Open to collaborate on data analytics projects
+- 💬 Talk to me about SQL, Statistics, Excel/Power BI, and Data Analytics roles
+- ⚡ Fun fact - I solve every problem manually first, then in Python
 
-## 👋 About Me
+<hr>
 
-I am a motivated **Data Analytics fresher** with practical knowledge of **Power BI, Excel, SQL, and Python**.  
-I enjoy converting raw data into meaningful insights through clean visuals and dashboards to support data-driven decision making.
+### 💻 Tech Stack
 
-🎯 **Career Objective:** Entry-level Data Analyst / Power BI Developer  
-📍 **Location:** Belgaum, Karnataka, India  
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white"/>
+</p>
 
----
+<p>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white"/>
+</p>
 
-## 🎓 Education
+<hr>
 
-**Bachelor of Computer Applications (BCA)**  
-Govindram Seksaria Science College, Tilakwadi, Belgaum  
-📅 *2022 – 2025*  
-📊 **CGPA:** 8.6  
+### 📊 GitHub Stats
 
----
+<p>
+<img src="https://github-readme-stats.vercel.app/api?username=Omkar182002&show_icons=true&theme=dark" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Omkar182002&theme=dark" height="165"/>
+</p>
 
-## 🛠️ Skills
+<hr>
 
-### 🔹 Programming Languages
-- Python
-- C
-- Java
-
-### 🔹 Data Analytics Tools
-- Power BI
-- Power Query
-- Excel (Pivot Tables, VLOOKUP)
-- SQL
-
-### 🔹 Python Libraries
-- NumPy (Basic)
-- Pandas (Basic)
-
-### 🔹 Web Development
-- HTML
-- CSS
-- Bootstrap 5
-
-### 🔹 Operating Systems
-- Windows 10 / 11
-- Linux
-
----
-
-## 📂 Projects
-
-### 🕵️ Crime Analysis System
-**Technologies:** Python, Django  
-- Built a crime data analysis system to manage and analyze crime-related records
-- Implemented data handling and visualization logic
-- Focused on structured data processing and reporting
-
----
-
-## 📈 Interests & Focus Areas
-
-- Data Cleaning & Analysis  
-- Dashboard Design (Power BI)  
-- Business Insights & Reporting  
-- Learning Advanced SQL & DAX  
-
----
-
-## 🗣️ Languages
-
-- English  
-- Hindi  
-
----
-
-## 📬 Contact & Links
-
-- 📧 **Email:** yallurkarom@gmail.com  
-- 📞 **Phone:** +91-6366589270  
-- 💼 **LinkedIn:**  
-  https://www.linkedin.com/in/omkar-yallurkar-1a8194353  
-
----
-
-## 🚀 Career Status
-
-- **Experience:** Fresher  
-- Actively seeking entry-level opportunities in **Data Analytics / Power BI**
-
----
-
-⭐ If you find my work interesting, feel free to explore my repositories and give a star!
+### 📬 Reach Me
+📧 yallurkarom@gmail.com &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/omkar-yallurkar-1a8194353)
