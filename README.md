@@ -12,6 +12,7 @@
 
 <hr>
 
+
 ### 💻 Tech Stack
 
 <p>
@@ -26,7 +27,16 @@
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white"/>
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/OOPs-6E4C13?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Regular%20Expressions-CC2927?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data%20Cleaning-2E8B57?style=for-the-badge"/>
 </p>
 
 <hr>
