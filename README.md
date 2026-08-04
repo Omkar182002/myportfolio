@@ -1,48 +1,59 @@
-<h1>Hello, I'm Omkar! 👋</h1>
-
+<h1 align="center">Hi, I'm Omkar Yallurkar 👋</h1>
+<h3 align="center">Data Analyst | Power BI Developer | Turning raw data into business decisions</h3>
+ 
+<p align="center">
+  <a href="https://www.linkedin.com/in/omkar-yallurkar-1a8194353"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:yallurkarom@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
 <hr>
-
-### 👤 About Me
-- 🎯 I'm working towards becoming a **Data Analyst**
-- 📊 Currently deep into **Hypothesis Testing, Statistics & SQL**
-- 🧠 Learning to turn raw data into business insights using Python & Power BI
-- 🤝 Open to collaborate on data analytics projects
-- 💬 Talk to me about SQL, Statistics, Excel/Power BI, and Data Analytics roles
-- ⚡ Fun fact - I solve every problem manually first, then in Python
-
+### 🎯 About Me
+ 
+- 🎓 BCA Graduate (2025) | Aspiring **Data Analyst / Power BI Developer**
+- 📊 I solve every problem **manually first**, then validate in **Python**
+- 🧮 Focused on **Hypothesis Testing, Statistics, SQL & Power BI**
+- 🎯 Actively looking for **entry-level Data Analyst / Power BI Developer** roles
+- 🤝 Open to collaborating on data analytics projects
 <hr>
-
-
-### 💻 Tech Stack
-
+### 🛠️ Tech Stack
+ 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,mysql,c,java,git,github,vscode" />
 </p>
-
+**Languages & Analysis**
 <p align="left">
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white"/>
 </p>
-
+**BI & Reporting**
 <p align="left">
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
   <img src="https://img.shields.io/badge/Jupyter-FA0F00?style=for-the-badge&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 </p>
+**Core Strengths**
 <p align="left">
   <img src="https://img.shields.io/badge/Data%20Cleaning-2E8B57?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Statistics-6A1B9A?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Statistics%20%26%20Hypothesis%20Testing-6A1B9A?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Dashboarding-F2C811?style=for-the-badge"/>
 </p>
-
 <hr>
-
+### 📊 GitHub Stats
+ 
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Omkar182002&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omkar182002&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400"/>
+</p>
+<p align="center"><i>⚠️ If the cards above show "Deployment Paused", the public instance is temporarily down. See the self-hosting note at the bottom.</i></p>
 <hr>
-
-### 📬 Reach Me
-📧 yallurkarom@gmail.com &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/omkar-yallurkar-1a8194353)
+### 📬 Let's Connect
+ 
+📧 [yallurkarom@gmail.com](mailto:yallurkarom@gmail.com) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/omkar-yallurkar-1a8194353)
+ 
+<hr>
