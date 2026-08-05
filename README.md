@@ -6,6 +6,7 @@
   <a href="mailto:yallurkarom@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 <hr>
+
 ### 🎯 About Me
  
 - 🎓 BCA Graduate (2025) | Aspiring **Data Analyst / Power BI Developer**
@@ -14,11 +15,20 @@
 - 🎯 Actively looking for **entry-level Data Analyst / Power BI Developer** roles
 - 🤝 Open to collaborating on data analytics projects
 <hr>
+
+### 🎓 Education
+
+![BCA](https://img.shields.io/badge/BCA-Bachelor%20of%20Computer%20Applications-0078D4?style=for-the-badge)  
+![College](https://img.shields.io/badge/Govindram%20Seksaria%20Science%20College-Tilakwadi%2C%20Belgaum-orange?style=for-the-badge)   
+![Study Period](https://img.shields.io/badge/2022--2025-Study%20Period-8BC34A?style=for-the-badge)  
+![CGPA](https://img.shields.io/badge/CGPA-8.6-FFD700?style=for-the-badge)   
+
 ### 🛠️ Tech Stack
  
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,mysql,c,java,git,github,vscode" />
 </p>
+
 **Languages & Analysis**
 <p align="left">
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
@@ -29,6 +39,7 @@
   <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white"/>
 </p>
+
 **BI & Reporting**
 <p align="left">
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
@@ -37,6 +48,7 @@
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
   <img src="https://img.shields.io/badge/Jupyter-FA0F00?style=for-the-badge&logo=jupyter&logoColor=white"/>
 </p>
+
 **Core Strengths**
 <p align="left">
   <img src="https://img.shields.io/badge/Data%20Cleaning-2E8B57?style=for-the-badge"/>
@@ -44,6 +56,7 @@
   <img src="https://img.shields.io/badge/Dashboarding-F2C811?style=for-the-badge"/>
 </p>
 <hr>
+
 ### 📊 GitHub Stats
  
 <p align="center">
@@ -52,6 +65,7 @@
 </p>
 <p align="center"><i>⚠️ If the cards above show "Deployment Paused", the public instance is temporarily down. See the self-hosting note at the bottom.</i></p>
 <hr>
+
 ### 📬 Let's Connect
  
 📧 [yallurkarom@gmail.com](mailto:yallurkarom@gmail.com) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/omkar-yallurkar-1a8194353)
