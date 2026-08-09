@@ -76,7 +76,7 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Omkar182002&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
-<p align="center"><i>⚠️ If the cards above show "Deployment Paused", the public instance is temporarily down. See the self-hosting note at the bottom.</i></p>
+
 
 <hr>
 
