@@ -80,15 +80,6 @@
 
 <hr>
 
-### 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Omkar182002/Omkar182002/output/github-contribution-grid-snake.svg" alt="Snake animation"/>
-</p>
-
-> 🔧 **Setup needed:** This snake only appears after you add a GitHub Action. See setup steps below.
-
-<hr>
 
 ### 📬 Let's Connect
 
