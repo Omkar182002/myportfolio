@@ -65,6 +65,20 @@
 
 <hr>
 
+### 🚀 Featured Projects
+
+**📞 [Telecom Customer Churn Dashboard](https://github.com/Omkar182002/telecom-customer-churn-dashboard)**  
+Interactive Power BI dashboard analyzing telecom customer churn, churn drivers, and retention insights.  
+`Power BI` `DAX`
+
+**👟 [Footwear Sales Dashboard](https://github.com/Omkar182002/footwear-sales-dashboard-project)**  
+Interactive Power BI dashboard analyzing footwear retail sales, product performance, and customer behavior.  
+`Power BI` `Retail Analytics`
+
+**📈 [Excel Superstore Sales Dashboard](https://github.com/Omkar182002/excel-superstore-sales-dashboard)**  
+Interactive Excel dashboard using Sample Superstore Dataset — Pivot Tables, Pivot Charts, Slicers, KPI Reporting.  
+`Excel` `Pivot Tables` `KPI Reporting`
+
 ### 📊 GitHub Stats
 
 <p align="center">
